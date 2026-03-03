@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Renova - Estética Avançada e Odontologia</title>
+    <style>
+        /* Estilos Globais */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f8fafc; color: #334155; line-height: 1.6; }
+        
+        /* Cores Principais - Tons de Saúde/Confiança */
+        :root {
+            --cor-primaria: #0ea5e9; /* Azul claro / Ciano */
+            --cor-secundaria: #0284c7; /* Azul escuro */
+            --cor-fundo-card: #ffffff;
+        }
+
+        /* Seção Principal (Hero) */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            /* Imagem de fundo clean/médica */
+            background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.9)), url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1470&auto=format&fit=crop') center/cover;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero h1 { font-size: 2.8rem; margin-bottom: 20px; color: #0f172a; font-weight: 800; }
+        .hero h1 span { color: var(--cor-primaria); }
+        .hero p { font-size: 1.2rem; max-width: 700px; margin-bottom: 40px; color: #475569; }
+
+        /* Botão de Alta Conversão (WhatsApp) */
+        .btn-cta {
+            background-color: var(--cor-primaria);
+            color: white;
+            text-decoration: none;
+            padding: 18px 45px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 8px; /* Bordas mais quadradas passam mais seriedade */
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3);
+            display: inline-block;
+        }
+        .btn-cta:hover {
+            background-color: var(--cor-secundaria);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(14, 165, 233, 0.5);
+        }
+
+        /* Seção de Tratamentos */
+        .servicos {
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .servicos h2 { font-size: 2.2rem; margin-bottom: 50px; color: #0f172a; }
+        .grid-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: var(--cor-fundo-card);
+            padding: 40px 30px;
+            border-radius: 12px;
+            width: 340px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border-bottom: 4px solid var(--cor-primaria);
+            transition: all 0.3s ease;
+        }
+        .card:hover { 
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        .card h3 { margin-bottom: 15px; font-size: 1.5rem; color: #0f172a; }
+        .card p { color: #64748b; font-size: 1rem; }
+        
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #0f172a;
+            font-size: 0.9rem;
+            color: #cbd5e1;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Sua melhor versão começa com um <span>Sorriso Perfeito</span></h1>
+        <p>Especialistas em Odontologia Estética e Harmonização Facial. Tecnologia de ponta e atendimento humanizado para transformar a sua autoestima.</p>
+        <a href="#" class="btn-cta">✨ Agendar Avaliação no WhatsApp</a>
+    </section>
+
+    <section class="servicos">
+        <h2>Nossos Tratamentos</h2>
+        <div class="grid-cards">
+            <div class="card">
+                <h3>💎 Lentes de Contato</h3>
+                <p>Transforme o formato, cor e alinhamento dos seus dentes em poucas sessões com nossas lentes em resina ou porcelana.</p>
+            </div>
+            <div class="card">
+                <h3>💉 Harmonização Facial</h3>
+                <p>Procedimentos minimamente invasivos como Botox e Preenchimento para realçar sua beleza natural com segurança.</p>
+            </div>
+            <div class="card">
+                <h3>🦷 Implantes Dentários</h3>
+                <p>Recupere a segurança para sorrir e mastigar com implantes modernos, rápidos e indolores.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Desenvolvido por GS Gabriel Soluções - Especialista em Sites para Clínicas</p>
+    </footer>
+
+</body>
+</html>
